@@ -1,0 +1,18 @@
+[
+  {
+    "url": "www.techstudiolabs.com",
+    "request": {
+      "url": "www.techstudiolabs.com",
+      "method": "GET",
+      "headers": {},
+      "body": null
+    },
+    "response": {},
+    "metadata": {
+      "timestamp": "2025-11-01T13:10:45.607206",
+      "final_url": null,
+      "content_type": null
+    },
+    "error": "Browser automation error: Page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL\nCall log:\n  - navigating to \"www.techstudiolabs.com\", waiting until \"networkidle\"\n"
+  }
+]

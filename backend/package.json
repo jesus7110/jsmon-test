@@ -1,0 +1,29 @@
+{
+  "name": "jsmon-rest-api",
+  "version": "1.0.0",
+  "description": "This is rest api server for the simple scraper ",
+  "keywords": [
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Jesus7110",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "worker": "node worker/scrapeWorker.js",
+    "dev": "nodemon index.js",
+    "dev:worker": "nodemon worker/scrapeWorker.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.1",
+    "bull": "^4.16.5",
+    "color": "^5.0.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "ioredis": "^5.8.2",
+    "mongoose": "^8.19.2",
+    "nodemon": "^3.1.10"
+  }
+}
